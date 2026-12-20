@@ -1,0 +1,51 @@
+{
+  "base_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "batch_size_eval": 16,
+  "blind": "51305bf5057ae176b8798e7917f8976a3c2960a1c3232230e7513427bc6e8caa",
+  "cuda_runtime": "12.8",
+  "e_gate": "full validation has errors and at least one train probe has a mixed group",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "include_supplementary_G": true,
+  "release_sha256": "071f7e6bc3073ce8a362508a6cd252ae56a7545401ccb23265c73b7c3647b1c6",
+  "selection": "fixed val-select-256; max strict count, earliest epoch on tie",
+  "software": {
+    "accelerate": "1.10.1",
+    "datasets": "4.1.1",
+    "peft": "0.17.1",
+    "tokenizers": "0.22.2",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.56.2",
+    "trl": "0.23.1"
+  },
+  "tokenizer_sha256": "f7bda681447e9350702fbe1fe2b38d53dfe36cb69e2dbe3c7deca6689e48a661",
+  "sft": {
+    "B": {
+      "adapter": {
+        "config_sha256": "9d69eac968b1ca65a8869a4f574ba3513852725b18268425ee4ed51f1169c1a0",
+        "sha256": "490c2a0ba6e73732cf919359ab010810aee96879cab43f36dc258cceaa2bc77b"
+      },
+      "n": 256,
+      "role": "B",
+      "rule": "max strict count on val-select-256; earliest epoch on tie",
+      "selected_epoch": 2,
+      "validation_correct": {
+        "1": 255,
+        "2": 256
+      }
+    },
+    "G": {
+      "adapter": {
+        "config_sha256": "505d375bf11fb52eea0e51bd1b4464c5998fb74cf6f5f62f5cbcae5032219edb",
+        "sha256": "61e240ebabfa8bc9ae63f2b400d528e3558464c44521bf3ee48728e475f6eab1"
+      },
+      "n": 256,
+      "role": "G",
+      "rule": "max strict count on val-select-256; earliest epoch on tie",
+      "selected_epoch": 2,
+      "validation_correct": {
+        "1": 254,
+        "2": 256
+      }
+    }
+  }
+}

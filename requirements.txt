@@ -1,0 +1,6 @@
+# First install the CUDA build of torch 2.8.0 for your hardware.
+transformers==4.56.2
+peft==0.17.1
+accelerate==1.10.1
+huggingface-hub==0.35.3
+tokenizers==0.22.2

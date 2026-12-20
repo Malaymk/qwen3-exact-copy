@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+models/
+runs/
+outputs/
+checkpoints/
+wandb/
+*.safetensors
+*.pt
+*.bin
+*.log
+*.zip
